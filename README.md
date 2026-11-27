@@ -1,6 +1,6 @@
 # File to Chat
 
-把右侧工作区文件树里的文件/文件夹直接送进对话输入框——不用再手打 `@` 路径。
+Send files and folders from the workspace file tree straight into the chat composer — no more typing `@` paths by hand.
 
 English | [中文](README.zh.md)
 
