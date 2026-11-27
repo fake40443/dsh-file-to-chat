@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "File to Chat",
+    "description": "Send files and folders from the workspace file tree into the conversation: right-click for \"Send to chat\", or drag a file onto the input box.",
+    "detail": "docs/DETAIL.md"
+  }
+}
